@@ -1,0 +1,31 @@
+:root {
+  --navy: #102b46;
+  --navy-soft: #174361;
+  --ink: #102b46;
+  --muted: #526779;
+  --cyan: #169e99;
+  --cyan-deep: #087b76;
+  --sun: #ffc44d;
+  --orange: #e19a26;
+  --cream: #f3f8f8;
+}
+.site-header { background: #fff; color: var(--navy); border-bottom: 1px solid #dce7eb; }
+.brand-logo { width: 240px; max-height: 64px; border-radius: 0; }
+.main-nav { color: var(--navy); }
+.main-nav>a:not(.nav-cta):hover { color: var(--cyan-deep); }
+.nav-cta { background: var(--navy); color: #fff; border-color: var(--navy); }
+.nav-cta span { color: var(--sun); }
+.menu-toggle { color: var(--navy); border-color: #b8cbd4; background: #fff; }
+.hero-shade { background: linear-gradient(90deg,rgba(9,29,48,.94),rgba(12,40,60,.74) 46%,rgba(12,40,60,.22)),linear-gradient(0deg,rgba(9,29,48,.4),transparent 60%); }
+.hero h1 em { color: var(--sun); }
+.button-sun { background: var(--sun); color: var(--navy); }
+.trust-strip,.products-section { background: var(--cream); }
+.about-section { background: #fff; }
+.gift-banner,.contact-section,.site-footer { background: var(--navy); }
+.eyebrow-dark,.strip-label,.text-link { color: var(--cyan-deep); }
+.photo-label-mark { background: var(--sun); color: var(--navy); }
+.footer-brand .brand-logo { background: #fff; padding: 5px; border-radius: 6px; }
+@media (max-width: 680px) {
+  .brand-logo { width: 195px; max-height: 52px; }
+  .main-nav { color: #fff; }
+}

@@ -2,32 +2,16 @@
 
 ## Company
 
-De OnyeteX Solar
+JOE ELECTRICAL ENGINEERING LTD
 
-## Brand description
+## Services
 
-- Business: Solar equipment importer and exporter
-- Tagline: Reliable Solar Solutions for a Brighter Tomorrow
-- Page title: De OnyeteX Solar | Reliable Solar Solutions
-- Description: Solar panels, solar lights, street lights, charge controllers, inverters, solar batteries, and more. Power your home, business, and office with solar energy.
+Electrical and solar services
 
-## Products from the supplied flyer
+## Contact
 
-- Solar panels
-- Solar lights
-- Street lights
-- Charge controllers
-- Inverters
-- Solar batteries
-- Additional solar products
+Phone: +234 903 400 7856
 
-## Contact details from the supplied flyer
+## Branding
 
-- Address: Ojo Alaba International Market, Ojo, Lagos
-- Phone: 08132362212
-
-## Website images
-
-- The De OnyeteX Solar logo is cropped from the supplied banner and used in the header, footer, favicon, and social metadata.
-- Existing product, About, and contact photos remain unchanged.
-- The rooftop solar panel photo remains the hero image.
+The website uses a custom electrical logo in navy, teal, and gold. Existing photographs are retained.
